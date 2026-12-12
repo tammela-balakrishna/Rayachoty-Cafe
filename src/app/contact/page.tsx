@@ -1,0 +1,1 @@
+import {Contact} from "@/components/cafe";export const metadata={title:"Contact us"};export default function Page(){return <section className="wrap section"><p className="eyebrow">RAYACHOTY CAFE</p><h1>Contact us</h1><Contact/></section>}
