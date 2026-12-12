@@ -1,0 +1,1 @@
+export const business = { name: "Rayachoty Cafe", tagline: "Crave It. Love It.", logo: "", whatsapp: "", phone: "", email: "", address: "", hours: "", maps: "", delivery: false, deliveryFee: 0, siteUrl: "", socials: [] as {name:string;url:string}[] };
