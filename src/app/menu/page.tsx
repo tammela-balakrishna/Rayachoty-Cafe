@@ -1,1 +1,1 @@
-import {Browse} from "@/components/cafe";export const metadata={title:"Explore our menu"};export default function Page(){return <section className="wrap section"><p className="eyebrow">RAYACHOTY CAFE</p><h1>Explore our menu</h1><Browse/></section>}
+import {Suspense} from "react";import {Browse} from "@/components/cafe";export const metadata={title:"Explore our menu"};export default function Page(){return <section className="wrap section"><p className="eyebrow">RAYACHOTY CAFE</p><h1>Explore our menu</h1><Suspense fallback={<p>Loading menu…</p>}><Browse/></Suspense></section>}
