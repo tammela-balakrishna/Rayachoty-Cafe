@@ -1,0 +1,1 @@
+import {Gallery} from "@/components/cafe";export const metadata={title:"Our gallery"};export default function Page(){return <section className="wrap section"><p className="eyebrow">RAYACHOTY CAFE</p><h1>Our gallery</h1><Gallery/></section>}
