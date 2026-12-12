@@ -1,0 +1,1 @@
+import {Cart} from "@/components/cafe";export const metadata={title:"Your cart"};export default function Page(){return <section className="wrap section"><p className="eyebrow">RAYACHOTY CAFE</p><h1>Your cart</h1><Cart/></section>}
