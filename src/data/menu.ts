@@ -1,0 +1,4 @@
+export const categories=[["tea","Tea","☕"],["coffee","Coffee","☕"],["shakes","Ice Cream & Milkshakes","🍨"],["burgers","Burgers","🍔"],["pizza","Pizza","🍕"],["chicken","Fried Chicken","🍗"],["sandwiches","Sandwiches","🥪"],["momos","Momos","🥟"],["rolls","Rolls","🌯"]].map(([id,name,icon])=>({id,name,icon}));
+export type Product={id:string;name:string;category:string;price:number;diet:"veg"|"nonveg";description:string;image:string;sample?:boolean;offer?:boolean};
+export const menu:Product[]=[{id:"burger",name:"Classic Burger",category:"burgers",price:99,diet:"veg",description:"Sample menu item",image:"",sample:true},{id:"pizza",name:"Cheese Pizza",category:"pizza",price:149,diet:"veg",description:"Sample menu item",image:"",sample:true},{id:"chicken",name:"Crispy Chicken",category:"chicken",price:199,diet:"nonveg",description:"Sample menu item",image:"",sample:true}];
+export const gallery:{src:string;alt:string;category:string}[]=[];
