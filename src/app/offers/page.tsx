@@ -1,0 +1,1 @@
+import {Browse} from "@/components/cafe";export const metadata={title:"Offers & combos"};export default function Page(){return <section className="wrap section"><p className="eyebrow">RAYACHOTY CAFE</p><h1>Offers &amp; combos</h1><Browse onlyOffers/></section>}
